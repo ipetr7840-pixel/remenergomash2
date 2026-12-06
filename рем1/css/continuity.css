@@ -1,0 +1,177 @@
+@keyframes page-out { to { opacity: 0; } }
+@keyframes page-in { from { opacity: 0; } }
+@keyframes photo-arrival {
+  from { opacity: .78; transform: translateY(9px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+.photo-arrived img { animation: 490ms cubic-bezier(.2,.65,.3,1) both photo-arrival; }
+
+:is(.page,.home) .mobile-nav {
+  display: flex;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-8px);
+  transition: opacity 220ms ease, transform 280ms ease, visibility 0s linear 280ms;
+}
+:is(.page,.home) .mobile-nav[data-open="true"] {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: none;
+  transition-delay: 0s;
+}
+
+.page-art:is(.page-art--machining,.page-art--equipment) img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.65;
+  object-fit: cover;
+  object-position: center;
+}
+
+.page.machining .phero__grid { align-items: center; }
+.page.machining #operations .sec-head { border-bottom: 0; padding-bottom: 0; }
+.operations-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 25px;
+  border-top: 1px solid var(--line-paper);
+  margin-top: 28px;
+  padding: 10px 0;
+}
+.operations-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  color: var(--copper);
+  font-size: 14px;
+  font-weight: 650;
+}
+.operations-nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
+
+.page.machining .op {
+  grid-template-columns: minmax(0,1.05fr) minmax(0,.95fr);
+  gap: clamp(28px,6vw,96px);
+  align-items: center;
+  padding: clamp(26px,5vw,72px) 0;
+  scroll-margin-top: calc(var(--bar) + 12px);
+}
+.page.machining .op:nth-of-type(even) .op__visual { grid-column: 2; grid-row: 1; }
+.page.machining .op:nth-of-type(even) .op__body { grid-column: 1; grid-row: 1; }
+.page.machining .op__visual {
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  min-height: 0;
+  aspect-ratio: 1.45;
+}
+.op__visual img { width: 100%; height: 100%; object-fit: cover; }
+.page.machining .op h3 { font-size: clamp(27px,3.4vw,52px); line-height: 1.08; }
+.page.machining .op__specs { grid-template-columns: repeat(auto-fit,minmax(min(120px,100%),1fr)); }
+.page.machining .op__foot .btn { min-width: 114px; }
+.page.machining #calculator .sec-head { border-bottom: 0; }
+.page.machining .tool-layout { gap: clamp(20px,3vw,48px); }
+.page.machining .panel { padding: clamp(16px,3vw,44px); border-color: transparent; }
+.page.machining .panel__head h3 { font-size: clamp(23px,2.4vw,36px); letter-spacing: -.045em; }
+.page.machining .calc-out { padding-top: 22px; }
+.page.machining .calc-row--main { border-top: 1px solid var(--line-paper); padding-top: 12px; }
+
+.process-gallery {
+  padding: clamp(52px,8vw,122px) var(--edge);
+  background: #edf0f3;
+  color: #20252a;
+}
+.process-gallery__head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: clamp(24px,4vw,60px);
+}
+.process-gallery h2 {
+  font: 550 clamp(36px,5vw,78px)/1.03 var(--font-display);
+  letter-spacing: -.065em;
+}
+.process-gallery p { margin-top: 10px; color: #48525d; }
+.process-gallery__head a { color: var(--blue); font-weight: 700; }
+.process-gallery__photos { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(14px,2vw,30px); }
+.process-gallery__photos img { width: 100%; height: auto; aspect-ratio: 1.25; object-fit: cover; }
+.process-gallery__photos figcaption { margin-top: 10px; font-weight: 650; }
+.process-gallery a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: .25em; }
+
+@media (max-width: 760px) {
+  .page.machining .op { grid-template-columns: 1fr; }
+  .page.machining .op:nth-of-type(even) :is(.op__visual,.op__body) { grid-column: auto; grid-row: auto; }
+  .operations-nav { gap: 0 16px; }
+}
+@media (max-width: 540px) {
+  .process-gallery__photos { grid-template-columns: 1fr; }
+  .process-gallery__photos img { aspect-ratio: 1.6; }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .001ms; }
+  .photo-arrived img, :is(.page,.home) .mobile-nav { animation: none; transition: none; }
+}
+@media print {
+  .operations-nav, .process-gallery { display: none; }
+  .page.machining .panel { border-color: #b7b7b7; }
+}
+
+
+/* Animate only the incoming copy. The chapter container follows the camera. */
+@media screen { #print-sheet { display: none; } }
+@keyframes type-in {
+  from { opacity: 0; translate: 0 min(.42em, 25px); }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes sheet-in {
+  from { opacity: 0; translate: 0 13px; }
+}
+@keyframes sheet-out {
+  to { opacity: 0; translate: 0 -7px; }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  .site-head { view-transition-name: masthead; }
+  ::view-transition-group(masthead) { animation-duration: 300ms; }
+  ::view-transition-old(root) { animation: sheet-out 230ms ease both; }
+  ::view-transition-new(root) { animation: sheet-in 380ms cubic-bezier(.2,.68,.23,1) both; }
+  .film-title span { display:block; }
+  .phero h1, .film-title span, .intro h2, .intro p, .phero__lead, .phero__actions,
+  .text-arrived, .route details[open] p, .picked:not([hidden]) b {
+    animation: type-in 590ms cubic-bezier(.18,.73,.23,1) backwards;
+  }
+  .intro h2, .phero__lead { animation-delay: 110ms; }
+  .intro p, .phero__actions { animation-delay: 185ms; }
+  p.text-arrived { animation-delay: 65ms; }
+  .picked:not([hidden]) b { animation-duration: 260ms; }
+  @supports not (view-transition-name: masthead) {
+    main { animation: page-in 270ms ease-out; }
+  }
+}
+@media (pointer: coarse), (max-width: 760px) {
+  :is(.page,.home) :is(input,select,textarea) { font-size: max(16px,1rem); }
+  .film .chapters :is(.prev,.next), .film .picked button { min-width:44px; height:44px; }
+  .film .picker select { min-height:44px; inset-block:-12px; }
+}
+@media (max-width: 370px) {
+  .home .picker span { display:none; }
+  .home .film-nav { inset-inline:3vw; gap:3px; font-size:12px; }
+  .home .chapters { gap:0; }
+  .page .phero h1 { font-size:9.45vw; }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  :is(.page,.home) .mobile-nav { max-height:calc(100dvh - var(--bar)); overflow-y:auto; }
+}
+@media (max-aspect-ratio:1/1) and (max-width:370px) {
+  .home { --copy:184px; }
+}
+@media (max-aspect-ratio:1/1) and (max-height:520px) {
+  .home { --bar:42px; --dock:50px; --copy:150px; }
+  .film .hint { display:none; }
+  .film .chapter p { font-size:12.5px; }
+}

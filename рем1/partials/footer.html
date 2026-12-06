@@ -1,0 +1,106 @@
+﻿<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="foot-title">Ремэнергомаш</div>
+        <p>Машиностроительное предприятие в Барнауле: механообработка по КД,
+           оборудование ТВЧ и УЗ, контроль и инженерная поддержка ПТО.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="index.html">О заводе</a></li>
+          <li><a href="machining.html">Механообработка</a></li>
+          <li><a href="equipment.html">Оборудование</a></li>
+          <li><a href="quality.html">Процесс и ОТК</a></li>
+          <li><a href="contacts.html">Контакты и ПТО</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Площадки</h4>
+        <address>
+          Офис и ПТО<br>г. Барнаул, ул. П. С. Кулагина,<br>зд. 28, офис 555
+        </address>
+        <address style="margin-top:12px">
+          Производство<br>г. Барнаул,<br>ул. П. С. Кулагина, 28/7А
+        </address>
+      </div>
+      <div class="foot-col">
+        <h4>Реквизиты</h4>
+        <div class="foot-req">
+          <b>ООО «Ремэнергомаш»</b><br>
+          ИНН 2224164175<br>
+          ОГРН 1132224007574<br>
+          ОКВЭД 28.29<br>
+          <a href="tel:+73852529020" style="display:inline-block;margin-top:10px;color:var(--on-ink);font-size:14px">+7 (3852) 52-90-20</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>© <span class="foot-year">2026</span> ООО «Ремэнергомаш»</span>
+      <span class="foot-note">Сведения на сайте носят справочный характер и приведены для предварительного
+        ознакомления до финального утверждения владельцем. Перечень операций, состав оборудования,
+        материалы, допуски и сроки уточняются ПТО по конкретной конструкторской документации
+        до заключения договора.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-scrim" id="tz-scrim" data-open="false"></div>
+<aside class="drawer" id="tz-drawer" data-open="false" role="dialog" aria-modal="true" aria-labelledby="tz-title">
+  <div class="drawer__head">
+    <div>
+      <div class="drawer__title" id="tz-title">Техническое задание</div>
+    </div>
+    <button class="close-x" type="button" data-drawer-close aria-label="Закрыть сборщик ТЗ"></button>
+  </div>
+  <div class="drawer__body" id="tz-list"></div>
+  <div class="drawer__foot">
+    <button class="btn btn--block" type="button" id="tz-print-btn">Сформировать бланк А4</button>
+    <a class="btn btn--ghost btn--block" href="contacts.html">Передать в ПТО</a>
+    <button class="btn btn--ghost btn--block" type="button" id="tz-clear-btn">Очистить</button>
+    <p class="notice">Позиции сохраняются в этом браузере (localStorage) и не отправляются на сервер.
+      Бланк формируется локально средствами печати браузера.</p>
+  </div>
+</aside>
+
+<div class="modal" id="drawing-modal" data-open="false" role="dialog" aria-modal="true" aria-labelledby="drawing-title">
+  <div class="modal__panel">
+    <div class="modal__head">
+      <div>
+        <div class="modal__title" id="drawing-title">Передать чертёж</div>
+      </div>
+      <button class="close-x" type="button" data-modal-close aria-label="Закрыть окно"></button>
+    </div>
+    <div class="modal__body">
+      <form data-local-form="drawing" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="dm-company">Организация</label>
+            <input id="dm-company" name="company" type="text" autocomplete="organization" placeholder="ООО «…»" required>
+            <span class="field__err">Укажите организацию</span></div>
+          <div class="field"><label for="dm-person">Контактное лицо</label>
+            <input id="dm-person" name="person" type="text" autocomplete="name" placeholder="Фамилия, имя" required>
+            <span class="field__err">Укажите контактное лицо</span></div>
+          <div class="field"><label for="dm-phone">Телефон</label>
+            <input id="dm-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+            <span class="field__err">Укажите телефон</span></div>
+          <div class="field"><label for="dm-email">E-mail</label>
+            <input id="dm-email" name="email" type="email" autocomplete="email" placeholder="name@company.ru"></div>
+          <div class="field span-2"><label for="dm-task">Задача</label>
+            <textarea id="dm-task" name="task" placeholder="Что нужно изготовить, материал, количество, требования по контролю"></textarea></div>
+        </div>
+        <p class="notice" style="margin-top:18px">Файл чертежа прикрепите на странице «Контакты» — там же
+          доступен локальный предпросмотр STEP/STL/SVG/DXF/PDF и печать бланка-спецификации.
+          Отправка происходит после вашего подтверждения по телефону или почте ПТО.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+          <button class="btn" type="submit">Сохранить заявку</button>
+          <a class="btn btn--ghost" href="contacts.html">Перейти к загрузке файлов</a>
+        </div>
+        <p id="drawing-status" class="mono mono--dim" style="margin-top:16px;text-transform:none;letter-spacing:.02em" hidden></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="print-sheet" aria-hidden="true"></div>
+

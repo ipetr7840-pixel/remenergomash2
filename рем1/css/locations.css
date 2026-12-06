@@ -1,0 +1,97 @@
+/* Equipment photos and contact locations */
+.equipment-photo { min-width: 0; }
+.equipment-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.55;
+  object-fit: cover;
+  background: var(--paper-2);
+}
+.equipment-photo figcaption {
+  color: var(--on-paper-dim);
+  margin-top: 9px;
+  font-size: 12px;
+}
+
+.page .contact-map { padding-top: 0; }
+.location-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-bottom: clamp(18px,3vw,36px);
+}
+.location-heading h2 {
+  font: 550 clamp(34px,5.2vw,84px)/1.02 var(--font-display);
+  letter-spacing: -.062em;
+}
+.location-map-frame {
+  width: 100%;
+  height: clamp(310px,42vw,530px);
+  display: block;
+  border: 1px solid var(--line-paper);
+  background: var(--paper-2);
+  scroll-margin-top: calc(var(--bar) + 12px);
+}
+.map-locations {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: clamp(18px,4vw,50px);
+}
+.map-location {
+  padding-top: clamp(18px,2vw,28px);
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line-paper);
+}
+.map-location h3 {
+  font-size: clamp(22px,2.35vw,36px);
+  font-weight: 550;
+  letter-spacing: -.045em;
+}
+.map-location p { color: var(--on-paper-dim); margin-top: 4px; }
+.map-location__actions {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: clamp(13px,2vw,26px);
+  margin-top: 6px;
+}
+.map-location__actions :is(a,button), .map-overview {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  color: var(--copper);
+  font-weight: 700;
+  font-size: 14px;
+}
+.contact-map :is(a,button):is(:hover,[aria-pressed="true"]) { text-decoration: underline; text-underline-offset: .24em; }
+@media (max-width: 680px) {
+  .map-locations { grid-template-columns: 1fr; gap: 0; }
+  .equipment-photo img { aspect-ratio: 1.26; }
+}
+@media print {
+  .location-map-frame, .map-location__actions, .map-overview { display: none; }
+}
+
+.location-map-frame { position: relative; isolation: isolate; }
+.map-status {
+  position: absolute;
+  bottom: 30px;
+  left: 12px;
+  right: 12px;
+  z-index: 800;
+  width: fit-content;
+  padding: 8px 12px;
+  background: #fff;
+  font-size: 14px;
+}
+.map-status a { color: var(--copper); }
+.location-pin {
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #164bb5;
+  box-shadow: 0 1px 3px #1a222d66;
+}
+.location-pin:focus-visible { outline: 2px solid #164bb5; outline-offset: 3px; }
+.contact-map .leaflet-container { font-family: var(--font-text); }
+.contact-map button { padding-inline: 0; }

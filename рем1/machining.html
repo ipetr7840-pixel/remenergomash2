@@ -1,0 +1,495 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%20-20%2072%2072%22%20fill%3D%22%23164bb5%22%3E%3Cpath%20transform%3D%22translate(7%201)%20skewX(-15)%22%20fill-rule%3D%22evenodd%22%20d%3D%22M1%2028V0H19Q29%200%2029%2010Q29%2020%2019%2020H9V28ZM9%207V13H18Q21%2013%2021%2010Q21%207%2018%207ZM32%2028V0H41L48%2014L55%200H64V28H56V13L51%2023H45L40%2013V28Z%22%2F%3E%3C%2Fsvg%3E">
+<title>Механообработка по КД — Ремэнергомаш</title>
+<meta name="description" content="Каталог операций механообработки по конструкторской документации: точение, фрезерование, шлицы, зубчатые венцы. Калькулятор массы заготовки и справочник ГОСТ.">
+<link rel="stylesheet" href="css/base.css?v=4">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/interior.css">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+<link rel="stylesheet" href="css/continuity.css?v=4">
+<link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body class="page machining">
+
+<a class="sr-only" href="#main">Перейти к содержанию</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="Ремэнергомаш — на главную">
+      <svg aria-hidden="true" viewBox="0 0 72 30" width="62" height="26" fill="currentColor">
+        <path transform="translate(7 1) skewX(-15)" fill-rule="evenodd" d="M1 28V0H19Q29 0 29 10Q29 20 19 20H9V28ZM9 7V13H18Q21 13 21 10Q21 7 18 7ZM32 28V0H41L48 14L55 0H64V28H56V13L51 23H45L40 13V28Z"/>
+      </svg><span>Ремэнергомаш</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html#directions">О заводе</a>
+      <a href="machining.html" aria-current="page">Механообработка</a>
+      <a href="equipment.html">Оборудование</a>
+      <a href="quality.html">Процесс и ОТК</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <div class="head-actions">
+      <button class="tz-pill" data-tz-open type="button">
+        <span>Сборщик ТЗ</span>
+        <span class="tz-pill__count" data-tz-count data-empty="true">0</span>
+      </button>
+      <button class="btn btn--sm" data-modal-open="drawing-modal" type="button">Передать чертёж</button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" data-open="false" aria-label="Мобильная навигация">
+  <a href="index.html#directions">О заводе</a>
+  <a href="machining.html" aria-current="page">Механообработка</a>
+  <a href="equipment.html">Оборудование</a>
+  <a href="quality.html">Процесс и ОТК</a>
+  <a href="contacts.html">Контакты</a>
+  <div class="mobile-nav__foot">
+    <a href="tel:+73852529020">+7 (3852) 52-90-20</a>
+    <a href="contacts.html">г. Барнаул, ул. П. С. Кулагина, зд. 28, оф. 555</a>
+  </div>
+</nav>
+
+<main id="main">
+
+<section class="phero phero--machining">
+  <div class="wrap">
+    <nav class="phero__crumb" aria-label="Путь к странице"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Механообработка</span></nav>
+    <h1>Механообработка</h1>
+    <div class="phero__grid">
+      <div class="phero__body">
+        <p class="phero__lead">Изготавливаем детали по конструкторской документации. Состав операций, материалы и допуски согласуем по чертежу.</p>
+        <div class="phero__actions">
+          <a class="btn" href="#operations">Операции <span aria-hidden="true">↓</span></a>
+          <a class="btn btn--ghost" href="#calculator">Рассчитать массу <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="page-art page-art--machining"><img src="photos/housing.webp" width="512" height="512" alt="Фрезерованный корпус с отверстиями под крепёж" fetchpriority="high" decoding="async"><figcaption>Фрезерованный корпус · иллюстрация</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ КАТАЛОГ ОПЕРАЦИЙ ============ -->
+  <section class="sec" id="operations">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>От заготовки<br>к детали</h2>
+        </div>
+        <p>Выберите операцию, чтобы добавить её в ТЗ. Фотографические иллюстрации показывают типы деталей и обработки.</p>
+      </div>
+
+      <nav class="operations-nav" aria-label="Виды обработки">
+        <a href="#turning">Точение</a><a href="#splines">Шлицы</a><a href="#gears">Зубчатые колёса</a>
+        <a href="#milling">Фрезерование</a><a href="#grinding">Шлифование</a><a href="#hardening">ТВЧ</a>
+      </nav>
+      <div class="ops">
+
+        <!-- 1 ТОЧЕНИЕ -->
+        <article class="op" id="turning">
+          <figure class="op__visual" data-photo>
+            <img src="photos/shaft.webp" width="512" height="512" alt="Точёный вал со ступенями и посадочными поверхностями" loading="lazy" decoding="async">
+          </figure>
+          <div class="op__body">
+            <h3>Точение ступенчатых валов</h3>
+            <p class="op__desc">Наружное и торцевое точение, расточка, проточки и фаски. За базу принимается
+              ось центров; размеры и допуски — строго по КД. Вал на главной странице собран именно
+              по такой схеме ступеней.</p>
+            <dl class="op__specs">
+              <div><dt>База</dt><dd>Ось центров</dd></div>
+              <div><dt>Контроль</dt><dd>Диаметры, биение</dd></div>
+              <div><dt>Материал</dt><dd>По КД</dd></div>
+            </dl>
+            <div class="op__foot">
+              <button class="btn btn--sm" type="button" data-add-tz
+                data-name="Точение ступенчатых валов" data-group="Механообработка"
+                data-spec="База: ось центров · контроль диаметров и биения"
+                data-label-added="Добавлено">В ТЗ</button>
+              
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 ШЛИЦЫ -->
+        <article class="op" id="splines">
+          <figure class="op__visual" data-photo>
+            <img src="photos/splines.webp" width="512" height="512" alt="Шлицевой вал и втулка с ответными шлицами" loading="lazy" decoding="async">
+          </figure>
+          <div class="op__body">
+            <h3>Шлицевые соединения</h3>
+            <p class="op__desc">Прямобочные и эвольвентные шлицы: фрезерование по делительной головке,
+              контроль шага и профиля. Шлицевой участок вала на главной — 12 позиций.</p>
+            <dl class="op__specs">
+              <div><dt>Профиль</dt><dd>Прямобочный</dd></div>
+              <div><dt>Контроль</dt><dd>Шаг, профиль</dd></div>
+              <div><dt>Центрирование</dt><dd>По КД</dd></div>
+            </dl>
+            <div class="op__foot">
+              <button class="btn btn--sm" type="button" data-add-tz
+                data-name="Шлицевые соединения" data-group="Механообработка"
+                data-spec="Прямобочный профиль · контроль шага и профиля"
+                data-label-added="Добавлено">В ТЗ</button>
+              
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 ЗУБЧАТЫЕ ВЕНЦЫ -->
+        <article class="op" id="gears">
+          <figure class="op__visual" data-photo>
+            <img src="photos/gear.webp" width="512" height="512" alt="Стальное зубчатое колесо с посадочным отверстием" loading="lazy" decoding="async">
+          </figure>
+          <div class="op__body">
+            <h3>Зубчатые колёса и венцы</h3>
+            <p class="op__desc">Нарезание зубьев, ступицы, шпоночные пазы и облегчающие отверстия.
+              Модуль, число зубьев и степень точности — по КД.</p>
+            <dl class="op__specs">
+              <div><dt>Модуль</dt><dd>По КД</dd></div>
+              <div><dt>Контроль</dt><dd>Шаг, толщина зуба</dd></div>
+              <div><dt>Термообработка</dt><dd>По требованию</dd></div>
+            </dl>
+            <div class="op__foot">
+              <button class="btn btn--sm" type="button" data-add-tz
+                data-name="Зубчатые колёса и венцы" data-group="Механообработка"
+                data-spec="Модуль и степень точности по КД · контроль шага и толщины зуба"
+                data-label-added="Добавлено">В ТЗ</button>
+              
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 ФРЕЗЕРОВАНИЕ -->
+        <article class="op" id="milling">
+          <figure class="op__visual" data-photo>
+            <img src="photos/housing.webp" width="512" height="512" alt="Фрезерованный корпус с отверстиями под крепёж" loading="lazy" decoding="async">
+          </figure>
+          <div class="op__body">
+            <h3>Фрезерование корпусных деталей</h3>
+            <p class="op__desc">Плоскости, пазы, карманы, отверстия по контуру. Обработка ведётся от
+              выбранных баз; допуски на параллельность и перпендикулярность — по КД.</p>
+            <dl class="op__specs">
+              <div><dt>База</dt><dd>По КД</dd></div>
+              <div><dt>Контроль</dt><dd>Плоскостность, координаты</dd></div>
+              <div><dt>Заготовка</dt><dd>Плита / отливка</dd></div>
+            </dl>
+            <div class="op__foot">
+              <button class="btn btn--sm" type="button" data-add-tz
+                data-name="Фрезерование корпусных деталей" data-group="Механообработка"
+                data-spec="Плоскости, пазы, карманы · контроль плоскостности и координат"
+                data-label-added="Добавлено">В ТЗ</button>
+              
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 ШЛИФОВАНИЕ -->
+        <article class="op" id="grinding">
+          <figure class="op__visual" data-photo>
+            <img src="photos/grinding.webp" width="512" height="512" alt="Шлифовальный круг у цилиндрической поверхности вала" loading="lazy" decoding="async">
+          </figure>
+          <div class="op__body">
+            <h3>Шлифование и доводка</h3>
+            <p class="op__desc">Круглое наружное и торцевое шлифование посадочных поверхностей.
+              Требуемая шероховатость и допуск формы — по КД; параметр Ra смотрите в справочнике ниже.</p>
+            <dl class="op__specs">
+              <div><dt>Поверхности</dt><dd>Посадочные шейки</dd></div>
+              <div><dt>Контроль</dt><dd>Ra, круглость</dd></div>
+              <div><dt>Припуск</dt><dd>По технологии</dd></div>
+            </dl>
+            <div class="op__foot">
+              <button class="btn btn--sm" type="button" data-add-tz
+                data-name="Шлифование и доводка" data-group="Механообработка"
+                data-spec="Посадочные поверхности · контроль Ra и круглости"
+                data-label-added="Добавлено">В ТЗ</button>
+              
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 ТВЕРДОСТЬ / ТВЧ -->
+        <article class="op" id="hardening">
+          <figure class="op__visual" data-photo>
+            <img src="photos/induction.webp" width="512" height="512" alt="Медный индуктор вокруг цилиндрической стальной детали" loading="lazy" decoding="async">
+          </figure>
+          <div class="op__body">
+            <h3>Термообработка и ТВЧ</h3>
+            <p class="op__desc">Индукционный нагрев, закалка и отпуск локальных зон. Режим нагрева
+              и охлаждения определяется материалом и требованиями чертежа.</p>
+            <dl class="op__specs">
+              <div><dt>Метод</dt><dd>Индукционный (ТВЧ)</dd></div>
+              <div><dt>Зона</dt><dd>Локальная</dd></div>
+              <div><dt>Контроль</dt><dd>Твёрдость по КД</dd></div>
+            </dl>
+            <div class="op__foot">
+              <button class="btn btn--sm" type="button" data-add-tz
+                data-name="Термообработка и ТВЧ" data-group="Механообработка"
+                data-spec="Индукционный нагрев · локальная закалка · контроль твёрдости"
+                data-label-added="Добавлено">В ТЗ</button>
+              
+            </div>
+          </div>
+        </article>
+
+
+      </div>
+    </div>
+
+  <!-- ============ КАЛЬКУЛЯТОР + СПРАВОЧНИК ============ -->
+  <section class="sec sec--tight" id="calculator" style="background:var(--paper-2);border-top:1px solid var(--line-paper);border-bottom:1px solid var(--line-paper)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Масса заготовки<br>и справочник</h2>
+        </div>
+        <p>Расчёт теоретической массы по геометрии и марке сплава, плюс метрические резьбы
+           и шкала шероховатости Ra — то, что чаще всего нужно на старте проработки.</p>
+      </div>
+
+      <div class="tool-layout">
+
+        <!-- КАЛЬКУЛЯТОР -->
+        <div class="panel">
+          <div class="panel__head">
+            <h3>Теоретическая масса</h3>
+            <span class="mono mono--dim">Расчёт по размерам</span>
+          </div>
+
+          <div class="shape-tabs" role="group" aria-label="Тип заготовки">
+            <button type="button" data-shape="round" aria-pressed="true">Круг / вал</button>
+            <button type="button" data-shape="pipe" aria-pressed="false">Труба</button>
+            <button type="button" data-shape="hex" aria-pressed="false">Шестигранник</button>
+            <button type="button" data-shape="plate" aria-pressed="false">Плита</button>
+          </div>
+
+          <div class="calc-grid">
+            <div class="field"><label for="calc-material">Марка сплава</label>
+              <select id="calc-material">
+                <option value="7.85" data-grade="Сталь 20">Сталь 20 — 7,85 г/см³</option>
+                <option value="7.85" data-grade="Сталь 45">Сталь 45 — 7,85 г/см³</option>
+                <option value="7.85" data-grade="40Х">40Х — 7,85 г/см³</option>
+                <option value="7.85" data-grade="40ХН">40ХН — 7,85 г/см³</option>
+                <option value="7.90" data-grade="12Х18Н10Т">12Х18Н10Т — 7,90 г/см³</option>
+                <option value="7.75" data-grade="20Х13">20Х13 — 7,75 г/см³</option>
+                <option value="8.65" data-grade="БрО10Ф1">БрО10Ф1 — 8,65 г/см³</option>
+                <option value="8.90" data-grade="Латунь ЛС59-1">ЛС59-1 — 8,90 г/см³</option>
+                <option value="2.70" data-grade="Алюминий АД31">АД31 — 2,70 г/см³</option>
+              </select>
+            </div>
+
+            <div class="field" id="f-d"><label for="calc-d">Диаметр D, мм</label>
+              <input id="calc-d" type="number" min="0" step="0.1" value="60" inputmode="decimal">
+            </div>
+
+            <div class="field" id="f-d2" hidden><label for="calc-d2">Внутренний диаметр d, мм</label>
+              <input id="calc-d2" type="number" min="0" step="0.1" value="40" inputmode="decimal">
+            </div>
+
+            <div class="field" id="f-a" hidden><label for="calc-a">Размер «под ключ» S, мм</label>
+              <input id="calc-a" type="number" min="0" step="0.1" value="36" inputmode="decimal">
+            </div>
+
+            <div class="field" id="f-w" hidden><label for="calc-w">Ширина B, мм</label>
+              <input id="calc-w" type="number" min="0" step="0.1" value="120" inputmode="decimal">
+            </div>
+
+            <div class="field" id="f-h" hidden><label for="calc-h">Высота H, мм</label>
+              <input id="calc-h" type="number" min="0" step="0.1" value="20" inputmode="decimal">
+            </div>
+
+            <div class="field"><label for="calc-l">Длина L, мм</label>
+              <input id="calc-l" type="number" min="0" step="0.1" value="300" inputmode="decimal">
+            </div>
+
+            <div class="field"><label for="calc-qty">Количество, шт</label>
+              <input id="calc-qty" type="number" min="1" step="1" value="1" inputmode="numeric">
+            </div>
+          </div>
+
+          <div class="calc-out" aria-live="polite">
+            <div class="calc-row"><span>Объём одной заготовки</span><b id="calc-vol">—</b></div>
+            <div class="calc-row"><span>Масса одной, кг</span><b id="calc-mass">—</b></div>
+            <div class="calc-row calc-row--main"><span>Масса партии, кг</span><b id="calc-total">—</b></div>
+            <div class="calc-row"><span>Плотность в расчёте</span><b id="calc-rho">—</b></div>
+          </div>
+          <p class="calc-note">Расчёт теоретический, без учёта припусков на обработку, допусков проката
+            и плюсовых отклонений. Масса партии — справочная величина для логистики; фактическую
+            массу определяет ПТО по КД.</p>
+        </div>
+
+        <!-- СПРАВОЧНИК -->
+        <div class="panel">
+          <div class="panel__head">
+            <h3>ГОСТ · резьба и Ra</h3>
+            <span class="mono mono--dim">Поиск по таблицам</span>
+          </div>
+
+          <div class="ref-search">
+            <label class="sr-only" for="ref-q">Поиск по справочнику</label>
+            <input id="ref-q" type="search" placeholder="М12, 6g, Ra 1.6, шлифование…" autocomplete="off">
+          </div>
+
+          <div class="ref-scroll">
+            <table class="ref-table" id="thread-table">
+              <caption>Метрическая резьба · ГОСТ 24705-2004 (диаметры и шаги)</caption>
+              <thead><tr><th>Резьба</th><th>Шаг P, мм</th><th>Ø наружн.</th><th>Ø средн.</th><th>Ø внутр.</th></tr></thead>
+              <tbody id="thread-body"></tbody>
+            </table>
+          </div>
+
+          <div style="margin-top:22px">
+            <div class="mono mono--dim" style="margin-bottom:12px">Шкала шероховатости Ra · ГОСТ 2789-73</div>
+            <div class="ra-scale" id="ra-scale"></div>
+          </div>
+          <p class="calc-note">Значения резьбы приведены для крупного шага; для мелких шагов и полей допуска
+            используйте соответствующие стандарты. Шкала Ra — ориентир для назначения обработки,
+            конкретное значение задаётся чертежом.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-band">
+    <div class="wrap cta-band__in">
+      <div>
+        <h2>Соберите ТЗ<br>из позиций каталога</h2>
+        <p>Отметьте нужные операции — сборщик ТЗ сформирует перечень и печатный бланк А4
+           с реквизитами для передачи в ПТО.</p>
+      </div>
+      <div class="cta-band__actions">
+        <button class="btn" type="button" data-tz-open>Открыть сборщик ТЗ</button>
+        <a class="btn btn--ghost" href="contacts.html">Контакты ПТО</a>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="foot-title">Ремэнергомаш</div>
+        <p>Машиностроительное предприятие в Барнауле: механообработка по КД,
+           оборудование ТВЧ и УЗ, контроль и инженерная поддержка ПТО.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="index.html">О заводе</a></li>
+          <li><a href="machining.html">Механообработка</a></li>
+          <li><a href="equipment.html">Оборудование</a></li>
+          <li><a href="quality.html">Процесс и ОТК</a></li>
+          <li><a href="contacts.html">Контакты и ПТО</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Площадки</h4>
+        <address>
+          Офис и ПТО<br>г. Барнаул, ул. П. С. Кулагина,<br>зд. 28, офис 555
+        </address>
+        <address style="margin-top:12px">
+          Производство<br>г. Барнаул,<br>ул. П. С. Кулагина, 28/7А
+        </address>
+      </div>
+      <div class="foot-col">
+        <h4>Реквизиты</h4>
+        <div class="foot-req">
+          <b>ООО «Ремэнергомаш»</b><br>
+          ИНН 2224164175<br>
+          ОГРН 1132224007574<br>
+          ОКВЭД 28.29<br>
+          <a href="tel:+73852529020" style="display:inline-block;margin-top:10px;color:var(--on-ink);font-size:14px">+7 (3852) 52-90-20</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>© <span class="foot-year">2026</span> ООО «Ремэнергомаш»</span>
+      <span class="foot-note">Сведения на сайте носят справочный характер и приведены для предварительного
+        ознакомления до финального утверждения владельцем. Перечень операций, состав оборудования,
+        материалы, допуски и сроки уточняются ПТО по конкретной конструкторской документации
+        до заключения договора.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-scrim" id="tz-scrim" data-open="false"></div>
+<aside class="drawer" id="tz-drawer" data-open="false" role="dialog" aria-modal="true" aria-labelledby="tz-title">
+  <div class="drawer__head">
+    <div>
+      <div class="drawer__title" id="tz-title">Техническое задание</div>
+    </div>
+    <button class="close-x" type="button" data-drawer-close aria-label="Закрыть сборщик ТЗ"></button>
+  </div>
+  <div class="drawer__body" id="tz-list"></div>
+  <div class="drawer__foot">
+    <button class="btn btn--block" type="button" id="tz-print-btn">Сформировать бланк А4</button>
+    <a class="btn btn--ghost btn--block" href="contacts.html">Передать в ПТО</a>
+    <button class="btn btn--ghost btn--block" type="button" id="tz-clear-btn">Очистить</button>
+    <p class="notice">Позиции сохраняются в этом браузере (localStorage) и не отправляются на сервер.
+      Бланк формируется локально средствами печати браузера.</p>
+  </div>
+</aside>
+
+<div class="modal" id="drawing-modal" data-open="false" role="dialog" aria-modal="true" aria-labelledby="drawing-title">
+  <div class="modal__panel">
+    <div class="modal__head">
+      <div>
+        <div class="modal__title" id="drawing-title">Передать чертёж</div>
+      </div>
+      <button class="close-x" type="button" data-modal-close aria-label="Закрыть окно"></button>
+    </div>
+    <div class="modal__body">
+      <form data-local-form="drawing" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="dm-company">Организация</label>
+            <input id="dm-company" name="company" type="text" autocomplete="organization" placeholder="ООО «…»" required>
+            <span class="field__err">Укажите организацию</span></div>
+          <div class="field"><label for="dm-person">Контактное лицо</label>
+            <input id="dm-person" name="person" type="text" autocomplete="name" placeholder="Фамилия, имя" required>
+            <span class="field__err">Укажите контактное лицо</span></div>
+          <div class="field"><label for="dm-phone">Телефон</label>
+            <input id="dm-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+            <span class="field__err">Укажите телефон</span></div>
+          <div class="field"><label for="dm-email">E-mail</label>
+            <input id="dm-email" name="email" type="email" autocomplete="email" placeholder="name@company.ru"></div>
+          <div class="field span-2"><label for="dm-task">Задача</label>
+            <textarea id="dm-task" name="task" placeholder="Что нужно изготовить, материал, количество, требования по контролю"></textarea></div>
+        </div>
+        <p class="notice" style="margin-top:18px">Файл чертежа прикрепите на странице «Контакты» — там же
+          доступен локальный предпросмотр STEP/STL/SVG/DXF/PDF и печать бланка-спецификации.
+          Отправка происходит после вашего подтверждения по телефону или почте ПТО.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+          <button class="btn" type="submit">Сохранить заявку</button>
+          <a class="btn btn--ghost" href="contacts.html">Перейти к загрузке файлов</a>
+        </div>
+        <p id="drawing-status" class="mono mono--dim" style="margin-top:16px;text-transform:none;letter-spacing:.02em" hidden></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="print-sheet" aria-hidden="true"></div>
+
+<script defer src="js/app.js?v=4"></script>
+<script defer src="js/machining.js"></script>
+<script>document.querySelectorAll('.foot-year').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
+<script src="js/photos.js" defer></script>
+</body>
+</html>
+

@@ -1,0 +1,48 @@
+/* ============================================================
+   print.css — печатный бланк-спецификация А4 + сопроводительный лист
+   ============================================================ */
+@page { size: A4; margin: 14mm 14mm 16mm; }
+
+#print-sheet { display: none; }
+
+@media print {
+  html, body { background: #fff !important; color: #000 !important; }
+  body > *:not(#print-sheet) { display: none !important; }
+
+  #print-sheet {
+    display: block !important;
+    font-family: 'Inter Tight', Arial, sans-serif;
+    font-size: 9.5pt; line-height: 1.45; color: #000;
+  }
+
+  .ps-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10mm; padding-bottom: 4mm; border-bottom: 1.2pt solid #000; }
+  .ps-brand { font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: 15pt; font-weight: 700; letter-spacing: -.02em; }
+  .ps-brand small { display: block; font-family: Arial, sans-serif; font-size: 6.5pt; font-weight: 400; letter-spacing: .16em; text-transform: uppercase; margin-top: 1.5mm; }
+  .ps-doc { text-align: right; }
+  .ps-doc b { display: block; font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: 12pt; font-weight: 600; }
+  .ps-doc span { display: block; font-size: 7pt; letter-spacing: .06em; margin-top: 1mm; }
+
+  .ps-meta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm 4mm; padding: 4mm 0; border-bottom: .6pt solid #999; }
+  .ps-meta div { font-size: 8pt; }
+  .ps-meta span { display: block; font-size: 5.8pt; letter-spacing: .12em; text-transform: uppercase; color: #555; margin-bottom: .8mm; }
+
+  .ps-table { width: 100%; border-collapse: collapse; margin-top: 4mm; }
+  .ps-table caption { text-align: left; font-size: 6pt; letter-spacing: .14em; text-transform: uppercase; color: #555; padding-bottom: 1.5mm; }
+  .ps-table th, .ps-table td { border: .5pt solid #999; padding: 1.8mm 2mm; text-align: left; vertical-align: top; font-size: 8pt; }
+  .ps-table th { background: #eee; font-size: 6pt; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+  .ps-table td.idx { width: 8mm; text-align: center; font-variant-numeric: tabular-nums; }
+  .ps-table td.note { width: 46mm; color: #333; }
+
+  .ps-block { margin-top: 5mm; break-inside: avoid; }
+  .ps-block h4 { font-size: 7pt; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1.5mm; }
+  .ps-block p { font-size: 8.5pt; border: .5pt solid #bbb; padding: 2.5mm; min-height: 12mm; }
+
+  .ps-sign { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; margin-top: 8mm; break-inside: avoid; }
+  .ps-sign div { font-size: 8pt; }
+  .ps-sign span { display: block; font-size: 5.8pt; letter-spacing: .12em; text-transform: uppercase; color: #555; margin-bottom: 1mm; }
+  .ps-sign i { display: block; border-bottom: .5pt solid #000; height: 8mm; }
+
+  .ps-foot { margin-top: 6mm; padding-top: 2.5mm; border-top: .5pt solid #999; font-size: 6pt; line-height: 1.55; color: #555; }
+  .ps-req { font-size: 6.5pt; margin-top: 1.5mm; }
+}
+

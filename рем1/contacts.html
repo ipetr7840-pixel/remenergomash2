@@ -1,0 +1,406 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%20-20%2072%2072%22%20fill%3D%22%23164bb5%22%3E%3Cpath%20transform%3D%22translate(7%201)%20skewX(-15)%22%20fill-rule%3D%22evenodd%22%20d%3D%22M1%2028V0H19Q29%200%2029%2010Q29%2020%2019%2020H9V28ZM9%207V13H18Q21%2013%2021%2010Q21%207%2018%207ZM32%2028V0H41L48%2014L55%200H64V28H56V13L51%2023H45L40%2013V28Z%22%2F%3E%3C%2Fsvg%3E">
+<title>Контакты и ПТО — Ремэнергомаш</title>
+<meta name="description" content="ООО «Ремэнергомаш», Барнаул: офис и ПТО, производственная площадка, реквизиты, приём чертежей с предпросмотром файлов и печатью бланка-спецификации.">
+<link rel="stylesheet" href="css/base.css?v=4">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/interior.css">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+<link rel="stylesheet" href="css/continuity.css?v=4">
+<link rel="stylesheet" href="map/leaflet.css">
+<link rel="stylesheet" href="css/locations.css?v=2">
+<link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body class="page">
+
+<a class="sr-only" href="#main">Перейти к содержанию</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="Ремэнергомаш — на главную">
+      <svg aria-hidden="true" viewBox="0 0 72 30" width="62" height="26" fill="currentColor">
+        <path transform="translate(7 1) skewX(-15)" fill-rule="evenodd" d="M1 28V0H19Q29 0 29 10Q29 20 19 20H9V28ZM9 7V13H18Q21 13 21 10Q21 7 18 7ZM32 28V0H41L48 14L55 0H64V28H56V13L51 23H45L40 13V28Z"/>
+      </svg><span>Ремэнергомаш</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html#directions">О заводе</a>
+      <a href="machining.html">Механообработка</a>
+      <a href="equipment.html">Оборудование</a>
+      <a href="quality.html">Процесс и ОТК</a>
+      <a href="contacts.html" aria-current="page">Контакты</a>
+    </nav>
+
+    <div class="head-actions">
+      <button class="tz-pill" data-tz-open type="button">
+        <span>Сборщик ТЗ</span>
+        <span class="tz-pill__count" data-tz-count data-empty="true">0</span>
+      </button>
+      <button class="btn btn--sm" data-modal-open="drawing-modal" type="button">Передать чертёж</button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" data-open="false" aria-label="Мобильная навигация">
+  <a href="index.html#directions">О заводе</a>
+  <a href="machining.html">Механообработка</a>
+  <a href="equipment.html">Оборудование</a>
+  <a href="quality.html">Процесс и ОТК</a>
+  <a href="contacts.html" aria-current="page">Контакты</a>
+  <div class="mobile-nav__foot">
+    <a href="tel:+73852529020">+7 (3852) 52-90-20</a>
+    <a href="contacts.html" aria-current="page">г. Барнаул, ул. П. С. Кулагина, зд. 28, оф. 555</a>
+  </div>
+</nav>
+
+<main id="main">
+
+<section class="phero phero--contacts">
+  <div class="wrap">
+    <nav class="phero__crumb" aria-label="Путь к странице"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Контакты и ПТО</span></nav>
+    <h1>Контакты и ПТО</h1>
+    <div class="phero__grid">
+      <div class="phero__body">
+        <p class="phero__lead">Передайте чертёж или уточните требования к детали. В разделе заявки доступны локальный предпросмотр файлов и печатный бланк.</p>
+        <div class="phero__actions">
+          <a class="btn" href="#files">Подготовить заявку <span aria-hidden="true">↓</span></a>
+          <a class="btn btn--ghost" href="#cards">Адреса и реквизиты <span aria-hidden="true">↓</span></a>
+          <a class="btn btn--ghost" href="#locations">Карта ↓</a>
+        </div>
+      </div>
+      <div class="page-contact"><a href="tel:+73852529020">+7 (3852) 52-90-20</a><address>г. Барнаул, ул. П. С. Кулагина, зд. 28, офис 555</address></div>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ КАРТОЧКИ ============ -->
+  <section class="sec" id="cards">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Куда идти<br>с чертежом</h2>
+        </div>
+        <p>ПТО принимает документацию и ведёт заявку до запуска. Телефон — быстрее всего,
+           для файлов используйте загрузку ниже.</p>
+      </div>
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <h3>Инженерная проработка</h3>
+          <address>г. Барнаул,<br>ул. П. С. Кулагина, зд. 28,<br>офис 555</address>
+          <div class="contact-card__main"><a href="tel:+73852529020">+7 (3852) 52-90-20</a></div>
+          <div class="contact-card__foot">
+            <button class="btn btn--sm btn--ghost" type="button" data-copy="+7 (3852) 52-90-20" data-copy-label="Телефон офиса">Скопировать телефон</button>
+          </div>
+          <p class="contact-card__hint">Приём заявок, вопросы по КД, согласование ревизий и спецификации.</p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Механообработка и сборка</h3>
+          <address>г. Барнаул,<br>ул. П. С. Кулагина, 28/7А</address>
+          <div class="contact-card__main"><a href="tel:+73852529020">+7 (3852) 52-90-20</a></div>
+          <div class="contact-card__foot">
+            <button class="btn btn--sm btn--ghost" type="button" data-copy="г. Барнаул, ул. П. С. Кулагина, 28/7А" data-copy-label="Адрес производства">Скопировать адрес</button>
+          </div>
+          <p class="contact-card__hint">Въезд и приёмка материалов — по предварительному согласованию с ПТО.</p>
+        </div>
+
+        <div class="contact-card">
+          <h3>ООО «Ремэнергомаш»</h3>
+          <address>ИНН 2224164175<br>ОГРН 1132224007574<br>ОКВЭД 28.29</address>
+          <div class="contact-card__main"><a href="tel:+73852529020">+7 (3852) 52-90-20</a></div>
+          <div class="contact-card__foot">
+            <button class="btn btn--sm btn--ghost" type="button" data-copy="ООО «Ремэнергомаш», ИНН 2224164175, ОГРН 1132224007574, ОКВЭД 28.29" data-copy-label="Реквизиты">Скопировать реквизиты</button>
+          </div>
+          <p class="contact-card__hint">Полный комплект реквизитов — в блоке ниже, с копированием по полю.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ РЕКВИЗИТЫ ============ -->
+  <section class="sec sec--tight" style="padding-top:0">
+    <div class="wrap">
+      <div class="req-block">
+        <div class="req-cell"><dt>Организация</dt><dd><b>ООО «Ремэнергомаш»</b>
+          <button class="copy-btn" type="button" data-copy="ООО «Ремэнергомаш»" data-copy-label="Название">Копия</button></dd></div>
+        <div class="req-cell"><dt>ИНН</dt><dd><b>2224164175</b>
+          <button class="copy-btn" type="button" data-copy="2224164175" data-copy-label="ИНН">Копия</button></dd></div>
+        <div class="req-cell"><dt>ОГРН</dt><dd><b>1132224007574</b>
+          <button class="copy-btn" type="button" data-copy="1132224007574" data-copy-label="ОГРН">Копия</button></dd></div>
+        <div class="req-cell"><dt>ОКВЭД</dt><dd><b>28.29</b>
+          <button class="copy-btn" type="button" data-copy="28.29" data-copy-label="ОКВЭД">Копия</button></dd></div>
+        <div class="req-cell"><dt>Телефон</dt><dd><b>+7 (3852) 52-90-20</b>
+          <button class="copy-btn" type="button" data-copy="+7 (3852) 52-90-20" data-copy-label="Телефон">Копия</button></dd></div>
+        <div class="req-cell"><dt>Офис и ПТО</dt><dd><b>Кулагина, зд. 28, оф. 555</b>
+          <button class="copy-btn" type="button" data-copy="г. Барнаул, ул. П. С. Кулагина, зд. 28, офис 555" data-copy-label="Адрес офиса">Копия</button></dd></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--tight contact-map" id="locations" aria-labelledby="locations-title">
+  <div class="wrap">
+    <div class="location-heading">
+      <h2 id="locations-title">Как добраться</h2>
+      <button class="map-overview" type="button" data-map-place="all" aria-pressed="true" hidden>Обе площадки</button>
+    </div>
+    <div class="location-map-frame" id="locations-map" aria-label="Карта офиса и производства">
+      <p class="map-status" role="status">Карту района можно открыть в <a href="https://www.openstreetmap.org/#map=16/53.3733/83.7770" target="_blank" rel="noopener">OpenStreetMap ↗</a>.</p>
+    </div>
+    <div class="map-locations">
+      <article class="map-location">
+        <h3>Офис и ПТО</h3>
+        <p>Барнаул, ул. Кулагина, 28, офис 555</p>
+        <div class="map-location__actions">
+          <button type="button" data-map-place="office" aria-pressed="false" hidden>Показать на карте</button>
+          <a href="https://yandex.com/maps/197/barnaul/house/ulitsa_kulagina_28/bEoYcQ9gTUcEQFtpfX92cnlqYQ%3D%3D/" target="_blank" rel="noopener">Карточка места ↗</a>
+          <a href="https://yandex.ru/maps/?rtext=~53.373672%2C83.780248&amp;rtt=auto" target="_blank" rel="noopener">Маршрут ↗</a>
+        </div>
+      </article>
+      <article class="map-location">
+        <h3>Производство</h3>
+        <p>Барнаул, ул. Кулагина, 28/7А</p>
+        <div class="map-location__actions">
+          <button type="button" data-map-place="production" aria-pressed="false" hidden>Показать на карте</button>
+          <a href="https://yandex.ru/maps/org/118923833273/" target="_blank" rel="noopener">Карточка места ↗</a>
+          <a href="https://yandex.ru/maps/?rtext=~53.373111%2C83.773748&amp;rtt=auto" target="_blank" rel="noopener">Маршрут ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ ЗАЯВКА + ФАЙЛЫ ============ -->
+  <section class="sec" id="files" style="border-top:1px solid var(--line-paper)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Чертёж<br>и заявка</h2>
+        </div>
+        <p>Файлы обрабатываются в браузере: ничего не уходит на сервер. Предпросмотр покажет
+           геометрию или страницу PDF, а бланк-спецификацию можно сразу распечатать.</p>
+      </div>
+
+      <div class="tool-layout">
+        <form data-local-form="contacts" novalidate id="contact-form">
+          <div class="form-grid">
+            <div class="field"><label for="ct-company">Организация</label>
+              <input id="ct-company" name="company" type="text" autocomplete="organization" placeholder="ООО «…»" required>
+              <span class="field__err">Укажите организацию</span></div>
+            <div class="field"><label for="ct-person">Контактное лицо</label>
+              <input id="ct-person" name="person" type="text" autocomplete="name" placeholder="Фамилия, имя" required>
+              <span class="field__err">Укажите контактное лицо</span></div>
+            <div class="field"><label for="ct-phone">Телефон</label>
+              <input id="ct-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+              <span class="field__err">Укажите телефон</span></div>
+            <div class="field"><label for="ct-email">E-mail</label>
+              <input id="ct-email" name="email" type="email" autocomplete="email" placeholder="name@company.ru"></div>
+            <div class="field span-2"><label for="ct-task">Задача</label>
+              <textarea id="ct-task" name="task" placeholder="Что изготовить, материал, количество, требования по контролю"></textarea></div>
+          </div>
+
+          <div class="field" style="margin-top:16px">
+            <label for="ct-files">Файлы чертежей и моделей</label>
+            <div class="dropzone" id="dropzone">
+              <input id="ct-files" type="file" multiple accept=".stl,.obj,.svg,.dxf,.png,.jpg,.jpeg,.pdf,.step,.stp,.dwg">
+              <div class="dropzone__ico" aria-hidden="true"></div>
+              <b>Перетащите файлы или нажмите</b>
+              <small>STL · OBJ · SVG · DXF · PNG · PDF · STEP · DWG</small>
+            </div>
+            <div class="file-list" id="file-list" aria-live="polite"></div>
+            <p class="field__hint">Предпросмотр: SVG и изображения — на экране; STL/OBJ — полигональная
+              модель; PDF — первая страница. Файлы не загружаются на сервер.</p>
+          </div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+            <button class="btn" type="submit">Сохранить заявку</button>
+            <button class="btn btn--ghost" type="button" data-print>Печать бланка А4</button>
+          </div>
+          <p id="contact-form-status" class="mono mono--dim" style="margin-top:16px;text-transform:none;letter-spacing:.02em" hidden></p>
+          <p class="notice" style="margin-top:16px">Форма работает локально: введённые данные сохраняются
+            только в этом браузере. Для передачи заявки используйте печатный бланк или телефон ПТО.
+            Тяжёлые файлы (>25 МБ) лучше передавать по согласованному каналу.</p>
+        </form>
+
+        <div>
+          <div class="panel">
+            <div class="panel__head">
+              <h3>Предпросмотр</h3>
+              <span class="mono mono--dim" id="preview-label">файл не выбран</span>
+            </div>
+            <div id="preview-host" style="min-height:280px;display:grid;place-items:center;background:var(--paper);border:1px solid var(--line-paper);overflow:hidden">
+              <p class="mono mono--dim" style="text-align:center;line-height:1.8;padding:24px;text-transform:none;letter-spacing:.02em">
+                Загрузите файл — здесь появится<br>предпросмотр геометрии или страницы
+              </p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+              <button class="btn btn--sm btn--ghost" type="button" id="preview-rotate" disabled>Повернуть</button>
+              <button class="btn btn--sm btn--ghost" type="button" id="preview-reset" disabled>Сбросить вид</button>
+            </div>
+            <p class="notice">Предпросмотр упрощённый и не заменяет проверку геометрии инженером.
+              Для точной оценки модели нужен исходный STEP.</p>
+          </div>
+
+          <div class="panel" style="margin-top:16px">
+            <div class="panel__head">
+              <h3>Бланк-спецификация</h3>
+              <span class="mono mono--dim">А4 · печать</span>
+            </div>
+            <div class="sheet-preview" id="sheet-mini">
+              <h3>Ремэнергомаш · бланк для ПТО</h3>
+              <div class="sheet-meta">
+                <div><span>Заказчик</span>заполняется из формы</div>
+                <div><span>Позиций в ТЗ</span><b data-mini-count>0</b></div>
+                <div><span>Формат</span>А4, книжная</div>
+              </div>
+              <ol data-mini-list></ol>
+              <div class="sheet-foot">Бланк формируется локально средствами печати браузера.
+                Не является офертой; параметры уточняет ПТО.</div>
+            </div>
+            <button class="btn btn--sm btn--block" type="button" id="mini-print" style="margin-top:12px">Печать бланка</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-band">
+    <div class="wrap cta-band__in">
+      <div>
+        <h2>Файлы приложены —<br>осталось передать</h2>
+        <p>Сформируйте бланк-спецификацию и свяжитесь с ПТО по телефону: файлы и перечень
+           ТЗ останутся в этом браузере до отправки удобным каналом.</p>
+      </div>
+      <div class="cta-band__actions">
+        <button class="btn" type="button" data-print>Печать бланка</button>
+        <button class="btn btn--ghost" type="button" data-tz-open>Сборщик ТЗ</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="foot-title">Ремэнергомаш</div>
+        <p>Машиностроительное предприятие в Барнауле: механообработка по КД,
+           оборудование ТВЧ и УЗ, контроль и инженерная поддержка ПТО.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="index.html">О заводе</a></li>
+          <li><a href="machining.html">Механообработка</a></li>
+          <li><a href="equipment.html">Оборудование</a></li>
+          <li><a href="quality.html">Процесс и ОТК</a></li>
+          <li><a href="contacts.html">Контакты и ПТО</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Площадки</h4>
+        <address>
+          Офис и ПТО<br>г. Барнаул, ул. П. С. Кулагина,<br>зд. 28, офис 555
+        </address>
+        <address style="margin-top:12px">
+          Производство<br>г. Барнаул,<br>ул. П. С. Кулагина, 28/7А
+        </address>
+      </div>
+      <div class="foot-col">
+        <h4>Реквизиты</h4>
+        <div class="foot-req">
+          <b>ООО «Ремэнергомаш»</b><br>
+          ИНН 2224164175<br>
+          ОГРН 1132224007574<br>
+          ОКВЭД 28.29<br>
+          <a href="tel:+73852529020" style="display:inline-block;margin-top:10px;color:var(--on-ink);font-size:14px">+7 (3852) 52-90-20</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>© <span class="foot-year">2026</span> ООО «Ремэнергомаш»</span>
+      <span class="foot-note">Сведения на сайте носят справочный характер и приведены для предварительного
+        ознакомления до финального утверждения владельцем. Перечень операций, состав оборудования,
+        материалы, допуски и сроки уточняются ПТО по конкретной конструкторской документации
+        до заключения договора.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-scrim" id="tz-scrim" data-open="false"></div>
+<aside class="drawer" id="tz-drawer" data-open="false" role="dialog" aria-modal="true" aria-labelledby="tz-title">
+  <div class="drawer__head">
+    <div>
+      <div class="drawer__title" id="tz-title">Техническое задание</div>
+    </div>
+    <button class="close-x" type="button" data-drawer-close aria-label="Закрыть сборщик ТЗ"></button>
+  </div>
+  <div class="drawer__body" id="tz-list"></div>
+  <div class="drawer__foot">
+    <button class="btn btn--block" type="button" id="tz-print-btn">Сформировать бланк А4</button>
+    <a class="btn btn--ghost btn--block" href="contacts.html">Передать в ПТО</a>
+    <button class="btn btn--ghost btn--block" type="button" id="tz-clear-btn">Очистить</button>
+    <p class="notice">Позиции сохраняются в этом браузере (localStorage) и не отправляются на сервер.
+      Бланк формируется локально средствами печати браузера.</p>
+  </div>
+</aside>
+
+<div class="modal" id="drawing-modal" data-open="false" role="dialog" aria-modal="true" aria-labelledby="drawing-title">
+  <div class="modal__panel">
+    <div class="modal__head">
+      <div>
+        <div class="modal__title" id="drawing-title">Передать чертёж</div>
+      </div>
+      <button class="close-x" type="button" data-modal-close aria-label="Закрыть окно"></button>
+    </div>
+    <div class="modal__body">
+      <form data-local-form="drawing" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="dm-company">Организация</label>
+            <input id="dm-company" name="company" type="text" autocomplete="organization" placeholder="ООО «…»" required>
+            <span class="field__err">Укажите организацию</span></div>
+          <div class="field"><label for="dm-person">Контактное лицо</label>
+            <input id="dm-person" name="person" type="text" autocomplete="name" placeholder="Фамилия, имя" required>
+            <span class="field__err">Укажите контактное лицо</span></div>
+          <div class="field"><label for="dm-phone">Телефон</label>
+            <input id="dm-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+            <span class="field__err">Укажите телефон</span></div>
+          <div class="field"><label for="dm-email">E-mail</label>
+            <input id="dm-email" name="email" type="email" autocomplete="email" placeholder="name@company.ru"></div>
+          <div class="field span-2"><label for="dm-task">Задача</label>
+            <textarea id="dm-task" name="task" placeholder="Что нужно изготовить, материал, количество, требования по контролю"></textarea></div>
+        </div>
+        <p class="notice" style="margin-top:18px">Файл чертежа прикрепите на странице «Контакты» — там же
+          доступен локальный предпросмотр STEP/STL/SVG/DXF/PDF и печать бланка-спецификации.
+          Отправка происходит после вашего подтверждения по телефону или почте ПТО.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+          <button class="btn" type="submit">Сохранить заявку</button>
+          <a class="btn btn--ghost" href="contacts.html">Перейти к загрузке файлов</a>
+        </div>
+        <p id="drawing-status" class="mono mono--dim" style="margin-top:16px;text-transform:none;letter-spacing:.02em" hidden></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="print-sheet" aria-hidden="true"></div>
+
+<script defer src="js/app.js?v=4"></script>
+<script defer src="js/contacts.js?v=4"></script>
+<script>document.querySelectorAll('.foot-year').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
+<script src="js/locations.js?v=4" defer></script>
+</body>
+</html>
+

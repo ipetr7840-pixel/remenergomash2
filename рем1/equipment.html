@@ -1,0 +1,437 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%20-20%2072%2072%22%20fill%3D%22%23164bb5%22%3E%3Cpath%20transform%3D%22translate(7%201)%20skewX(-15)%22%20fill-rule%3D%22evenodd%22%20d%3D%22M1%2028V0H19Q29%200%2029%2010Q29%2020%2019%2020H9V28ZM9%207V13H18Q21%2013%2021%2010Q21%207%2018%207ZM32%2028V0H41L48%2014L55%200H64V28H56V13L51%2023H45L40%2013V28Z%22%2F%3E%3C%2Fsvg%3E">
+<title>Оборудование ТВЧ и УЗ — Ремэнергомаш</title>
+<meta name="description" content="Промышленные установки индукционного нагрева ТВЧ, ультразвуковой очистки и электротермическое оборудование. Конфигуратор опросного листа.">
+<link rel="stylesheet" href="css/base.css?v=4">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/interior.css">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+<link rel="stylesheet" href="css/continuity.css?v=4">
+<link rel="stylesheet" href="css/locations.css">
+<link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body class="page">
+
+<a class="sr-only" href="#main">Перейти к содержанию</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="Ремэнергомаш — на главную">
+      <svg aria-hidden="true" viewBox="0 0 72 30" width="62" height="26" fill="currentColor">
+        <path transform="translate(7 1) skewX(-15)" fill-rule="evenodd" d="M1 28V0H19Q29 0 29 10Q29 20 19 20H9V28ZM9 7V13H18Q21 13 21 10Q21 7 18 7ZM32 28V0H41L48 14L55 0H64V28H56V13L51 23H45L40 13V28Z"/>
+      </svg><span>Ремэнергомаш</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html#directions">О заводе</a>
+      <a href="machining.html">Механообработка</a>
+      <a href="equipment.html" aria-current="page">Оборудование</a>
+      <a href="quality.html">Процесс и ОТК</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <div class="head-actions">
+      <button class="tz-pill" data-tz-open type="button">
+        <span>Сборщик ТЗ</span>
+        <span class="tz-pill__count" data-tz-count data-empty="true">0</span>
+      </button>
+      <button class="btn btn--sm" data-modal-open="drawing-modal" type="button">Передать чертёж</button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" data-open="false" aria-label="Мобильная навигация">
+  <a href="index.html#directions">О заводе</a>
+  <a href="machining.html">Механообработка</a>
+  <a href="equipment.html" aria-current="page">Оборудование</a>
+  <a href="quality.html">Процесс и ОТК</a>
+  <a href="contacts.html">Контакты</a>
+  <div class="mobile-nav__foot">
+    <a href="tel:+73852529020">+7 (3852) 52-90-20</a>
+    <a href="contacts.html">г. Барнаул, ул. П. С. Кулагина, зд. 28, оф. 555</a>
+  </div>
+</nav>
+
+<main id="main">
+
+<section class="phero phero--equipment">
+  <div class="wrap">
+    <nav class="phero__crumb" aria-label="Путь к странице"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Оборудование</span></nav>
+    <h1>Оборудование</h1>
+    <div class="phero__grid">
+      <div class="phero__body">
+        <p class="phero__lead">Подбираем установки индукционного нагрева, ультразвуковой очистки и электротермии по параметрам вашего процесса.</p>
+        <div class="phero__actions">
+          <a class="btn" href="#units">Посмотреть установки <span aria-hidden="true">↓</span></a>
+          <a class="btn btn--ghost" href="#configurator">Заполнить опросный лист <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="page-art page-art--equipment" data-photo>
+        <img src="photos/induction.webp" width="512" height="512" alt="Медный индуктор вокруг цилиндрической стальной детали" fetchpriority="high" decoding="async">
+        <figcaption>Индукционный нагрев детали · иллюстрация</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ УСТАНОВКИ ============ -->
+  <section class="sec" id="units">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Установки<br>и процессы</h2>
+        </div>
+        <p>Три группы оборудования. Для каждой указано, какие параметры нужно уточнить перед подбором установки.</p>
+      </div>
+
+      <div class="eq-list">
+
+        <!-- ТВЧ -->
+        <article class="eq">
+          <figure class="equipment-photo" data-photo>
+            <img src="photos/induction.webp" width="512" height="512" alt="Медный индуктор нагревает цилиндрическую металлическую деталь" loading="lazy" decoding="async">
+            <figcaption>Индукционный нагрев детали · иллюстрация</figcaption>
+          </figure>
+          <div>
+            <h3>Установки индукционного нагрева ТВЧ</h3>
+            <p class="eq__desc">Нагрев под закалку, отпуск, пайку и горячую посадку. Преобразователь
+              частоты питает колебательный контур с индуктором — нагрев идёт в поверхностном слое детали
+              без контакта с ней.</p>
+            <ul class="eq__points">
+              <li>Частота и мощность подбираются под глубину прогреваемого слоя и материал.</li>
+              <li>Индуктор проектируется под геометрию детали — зона нагрева задаётся его профилем.</li>
+              <li>Контур охлаждается водой; требования к контуру входят в опросный лист.</li>
+              <li>Режим (мощность, выдержка, охлаждение) фиксируется в технологической карте.</li>
+            </ul>
+            <div class="op__foot" style="margin-top:18px">
+              <button class="btn btn--sm" type="button" data-add-tz
+                data-name="Установка индукционного нагрева ТВЧ" data-group="Оборудование"
+                data-spec="Подбор частоты и мощности по глубине слоя · индуктор под деталь"
+                data-label-added="Добавлено">В ТЗ</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- УЗ -->
+        <article class="eq eq--rev">
+          <figure class="equipment-photo" data-photo>
+            <img src="photos/ultrasonic.webp" width="768" height="1024" alt="Открытая ультразвуковая ванна с металлическими деталями в сетчатой корзине" loading="lazy" decoding="async">
+            <figcaption>Ультразвуковая очистка деталей · иллюстрация</figcaption>
+          </figure>
+          <div>
+            <h3>Ультразвуковые установки</h3>
+            <p class="eq__desc">Очистка поверхностей в рабочей жидкости — снятие технологических
+              загрязнений, продуктов обработки и остатков СОЖ перед контролем или сборкой.</p>
+            <ul class="eq__points">
+              <li>Частота и акустическая мощность подбираются под тип загрязнения и геометрию.</li>
+              <li>Моющий модуль и состав жидкости зависят от материала и требований к чистоте.</li>
+              <li>Опрессовка, промывка и сушка могут входить в линию очистки.</li>
+              <li>Режимы очистки фиксируются и воспроизводятся от партии к партии.</li>
+            </ul>
+            <div class="op__foot" style="margin-top:18px">
+              <button class="btn btn--sm" type="button" data-add-tz
+                data-name="Ультразвуковая установка очистки" data-group="Оборудование"
+                data-spec="Подбор частоты и мощности · состав моющей жидкости"
+                data-label-added="Добавлено">В ТЗ</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ЭЛЕКТРОТЕРМИЯ -->
+        <article class="eq">
+          <figure class="equipment-photo" data-photo>
+            <img src="photos/furnace.webp" width="768" height="1024" alt="Камерная электропечь с открытой дверцей и металлической деталью внутри" loading="lazy" decoding="async">
+            <figcaption>Камерная электропечь · иллюстрация</figcaption>
+          </figure>
+          <div>
+            <h3>Электротермическое оборудование</h3>
+            <p class="eq__desc">Камерные и шахтные электрические печи, ванны, сушильные и нагревательные
+              модули для термообработки, отпуска и подготовки под сборку.</p>
+            <ul class="eq__points">
+              <li>Рабочая температура и среда (воздух, защитная атмосфера) задаются задачей.</li>
+              <li>Точность поддержания температуры и равномерность по камере — параметры опросного листа.</li>
+              <li>Загрузка, габариты садки и способ контроля температуры уточняются отдельно.</li>
+              <li>Для процессов с контролем параметров предусматривается регистрация.</li>
+            </ul>
+            <div class="op__foot" style="margin-top:18px">
+              <button class="btn btn--sm" type="button" data-add-tz
+                data-name="Электротермическое оборудование" data-group="Оборудование"
+                data-spec="Рабочая температура и среда · точность и равномерность по камере"
+                data-label-added="Добавлено">В ТЗ</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ КОНФИГУРАТОР ОПРОСНОГО ЛИСТА ============ -->
+  <section class="sec sec--tight" id="configurator" style="background:var(--paper-2);border-top:1px solid var(--line-paper)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Опросный<br>лист</h2>
+        </div>
+        <p>Пять шагов, которые превращают задачу в опросный лист. Результат можно передать в ТЗ
+           и распечатать вместе с бланком-спецификацией.</p>
+      </div>
+
+      <div class="cfg-layout">
+        <div>
+          <div class="steps-list" id="cfg-steps">
+
+            <div class="cfg-step is-open" data-step="1">
+              <button class="cfg-step__btn" type="button" aria-expanded="true">
+                <span class="cfg-step__no">1</span>
+                <span class="cfg-step__lbl">Тип процесса</span>
+                <span class="cfg-step__sum" data-sum="type">не выбран</span>
+              </button>
+              <div class="cfg-step__body">
+                <div class="cfg-options" data-key="type" data-title="Тип процесса">
+                  <button type="button" data-val="Индукционный нагрев ТВЧ">Нагрев ТВЧ</button>
+                  <button type="button" data-val="Ультразвуковая очистка">УЗ-очистка</button>
+                  <button type="button" data-val="Электротермическая обработка">Электротермия</button>
+                  <button type="button" data-val="Комбинированная линия">Комбинированная линия</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="cfg-step" data-step="2">
+              <button class="cfg-step__btn" type="button" aria-expanded="false">
+                <span class="cfg-step__no">2</span>
+                <span class="cfg-step__lbl">Задача обработки</span>
+                <span class="cfg-step__sum" data-sum="task">не выбран</span>
+              </button>
+              <div class="cfg-step__body">
+                <div class="cfg-options" data-key="task" data-title="Задача">
+                  <button type="button" data-val="Закалка поверхностного слоя">Закалка</button>
+                  <button type="button" data-val="Отпуск после закалки">Отпуск</button>
+                  <button type="button" data-val="Горячая посадка сопряжения">Горячая посадка</button>
+                  <button type="button" data-val="Пайка твёрдым припоем">Пайка</button>
+                  <button type="button" data-val="Очистка перед контролем">Очистка</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="cfg-step" data-step="3">
+              <button class="cfg-step__btn" type="button" aria-expanded="false">
+                <span class="cfg-step__no">3</span>
+                <span class="cfg-step__lbl">Геометрия и масса детали</span>
+                <span class="cfg-step__sum" data-sum="geo">не задано</span>
+              </button>
+              <div class="cfg-step__body">
+                <div class="calc-grid">
+                  <div class="field"><label for="cfg-d">Наибольший диаметр, мм</label>
+                    <input id="cfg-d" type="number" min="0" step="1" placeholder="например, 120" data-k="d"></div>
+                  <div class="field"><label for="cfg-l">Длина / высота, мм</label>
+                    <input id="cfg-l" type="number" min="0" step="1" placeholder="например, 300" data-k="l"></div>
+                  <div class="field span-2"><label for="cfg-mass">Масса детали, кг (если известна)</label>
+                    <input id="cfg-mass" type="number" min="0" step="0.1" placeholder="необязательно" data-k="mass"></div>
+                </div>
+                <p class="field__hint" style="margin-top:10px">Габариты нужны для оценки зоны нагрева и рабочего
+                  пространства установки; точная геометрия уточняется по чертежу.</p>
+              </div>
+            </div>
+
+            <div class="cfg-step" data-step="4">
+              <button class="cfg-step__btn" type="button" aria-expanded="false">
+                <span class="cfg-step__no">4</span>
+                <span class="cfg-step__lbl">Материал и требования</span>
+                <span class="cfg-step__sum" data-sum="mat">не выбран</span>
+              </button>
+              <div class="cfg-step__body">
+                <div class="cfg-options" data-key="mat" data-title="Материал">
+                  <button type="button" data-val="Углеродистая сталь">Углеродистая сталь</button>
+                  <button type="button" data-val="Легированная сталь">Легированная сталь</button>
+                  <button type="button" data-val="Нержавеющая сталь">Нержавеющая сталь</button>
+                  <button type="button" data-val="Цветной сплав">Цветной сплав</button>
+                </div>
+                <div class="cfg-options" data-key="req" data-title="Требования" style="margin-top:8px">
+                  <button type="button" data-val="Контроль температуры в цикле">Контроль температуры</button>
+                  <button type="button" data-val="Водяное охлаждение контура">Водяное охлаждение</button>
+                  <button type="button" data-val="Регистрация параметров">Регистрация параметров</button>
+                  <button type="button" data-val="Защитная атмосфера">Защитная атмосфера</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="cfg-step" data-step="5">
+              <button class="cfg-step__btn" type="button" aria-expanded="false">
+                <span class="cfg-step__no">5</span>
+                <span class="cfg-step__lbl">Производительность и режим</span>
+                <span class="cfg-step__sum" data-sum="prod">не выбран</span>
+              </button>
+              <div class="cfg-step__body">
+                <div class="cfg-options" data-key="prod" data-title="Режим">
+                  <button type="button" data-val="Единичные детали / опытное производство">Единично</button>
+                  <button type="button" data-val="Мелкая серия">Мелкая серия</button>
+                  <button type="button" data-val="Серийное производство">Серия</button>
+                </div>
+                <div class="field" style="margin-top:12px"><label for="cfg-task-text">Комментарий к задаче</label>
+                  <textarea id="cfg-task-text" data-k="task" placeholder="Что важно учесть: зона нагрева, ограничения по габаритам, условия эксплуатации"></textarea></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <aside class="cfg-summary" aria-label="Сводка опросного листа">
+          <div class="cfg-summary__head">Опросный лист · сводка</div>
+          <div class="cfg-progress"><i id="cfg-progress" style="width:0"></i></div>
+          <dl id="cfg-summary-list">
+            <div><dt>Процесс</dt><dd data-s="type">—</dd></div>
+            <div><dt>Задача</dt><dd data-s="task">—</dd></div>
+            <div><dt>Геометрия</dt><dd data-s="geo">—</dd></div>
+            <div><dt>Материал</dt><dd data-s="mat">—</dd></div>
+            <div><dt>Режим</dt><dd data-s="prod">—</dd></div>
+          </dl>
+          <div class="cfg-summary__foot">
+            <button class="btn btn--block" type="button" id="cfg-add">Добавить в ТЗ</button>
+            <button class="btn btn--ghost btn--block" type="button" id="cfg-print">Печать опросного листа</button>
+            <p class="notice" style="margin-top:4px">Опросный лист — черновик для обсуждения. Конкретное
+              исполнение оборудования определяется ПТО после уточнения задачи.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-band">
+    <div class="wrap cta-band__in">
+      <div>
+        <h2>Опишите процесс —<br>подберём исполнение</h2>
+        <p>Пришлите опросный лист или чертёж: ПТО уточнит частоту, мощность, зону нагрева
+           и требования к оснастке.</p>
+      </div>
+      <div class="cta-band__actions">
+        <button class="btn" type="button" data-modal-open="drawing-modal">Передать чертёж</button>
+        <button class="btn btn--ghost" type="button" data-tz-open>Сборщик ТЗ</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="foot-title">Ремэнергомаш</div>
+        <p>Машиностроительное предприятие в Барнауле: механообработка по КД,
+           оборудование ТВЧ и УЗ, контроль и инженерная поддержка ПТО.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="index.html">О заводе</a></li>
+          <li><a href="machining.html">Механообработка</a></li>
+          <li><a href="equipment.html">Оборудование</a></li>
+          <li><a href="quality.html">Процесс и ОТК</a></li>
+          <li><a href="contacts.html">Контакты и ПТО</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Площадки</h4>
+        <address>
+          Офис и ПТО<br>г. Барнаул, ул. П. С. Кулагина,<br>зд. 28, офис 555
+        </address>
+        <address style="margin-top:12px">
+          Производство<br>г. Барнаул,<br>ул. П. С. Кулагина, 28/7А
+        </address>
+      </div>
+      <div class="foot-col">
+        <h4>Реквизиты</h4>
+        <div class="foot-req">
+          <b>ООО «Ремэнергомаш»</b><br>
+          ИНН 2224164175<br>
+          ОГРН 1132224007574<br>
+          ОКВЭД 28.29<br>
+          <a href="tel:+73852529020" style="display:inline-block;margin-top:10px;color:var(--on-ink);font-size:14px">+7 (3852) 52-90-20</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>© <span class="foot-year">2026</span> ООО «Ремэнергомаш»</span>
+      <span class="foot-note">Сведения на сайте носят справочный характер и приведены для предварительного
+        ознакомления до финального утверждения владельцем. Перечень операций, состав оборудования,
+        материалы, допуски и сроки уточняются ПТО по конкретной конструкторской документации
+        до заключения договора.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-scrim" id="tz-scrim" data-open="false"></div>
+<aside class="drawer" id="tz-drawer" data-open="false" role="dialog" aria-modal="true" aria-labelledby="tz-title">
+  <div class="drawer__head">
+    <div>
+      <div class="drawer__title" id="tz-title">Техническое задание</div>
+    </div>
+    <button class="close-x" type="button" data-drawer-close aria-label="Закрыть сборщик ТЗ"></button>
+  </div>
+  <div class="drawer__body" id="tz-list"></div>
+  <div class="drawer__foot">
+    <button class="btn btn--block" type="button" id="tz-print-btn">Сформировать бланк А4</button>
+    <a class="btn btn--ghost btn--block" href="contacts.html">Передать в ПТО</a>
+    <button class="btn btn--ghost btn--block" type="button" id="tz-clear-btn">Очистить</button>
+    <p class="notice">Позиции сохраняются в этом браузере (localStorage) и не отправляются на сервер.
+      Бланк формируется локально средствами печати браузера.</p>
+  </div>
+</aside>
+
+<div class="modal" id="drawing-modal" data-open="false" role="dialog" aria-modal="true" aria-labelledby="drawing-title">
+  <div class="modal__panel">
+    <div class="modal__head">
+      <div>
+        <div class="modal__title" id="drawing-title">Передать чертёж</div>
+      </div>
+      <button class="close-x" type="button" data-modal-close aria-label="Закрыть окно"></button>
+    </div>
+    <div class="modal__body">
+      <form data-local-form="drawing" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="dm-company">Организация</label>
+            <input id="dm-company" name="company" type="text" autocomplete="organization" placeholder="ООО «…»" required>
+            <span class="field__err">Укажите организацию</span></div>
+          <div class="field"><label for="dm-person">Контактное лицо</label>
+            <input id="dm-person" name="person" type="text" autocomplete="name" placeholder="Фамилия, имя" required>
+            <span class="field__err">Укажите контактное лицо</span></div>
+          <div class="field"><label for="dm-phone">Телефон</label>
+            <input id="dm-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+            <span class="field__err">Укажите телефон</span></div>
+          <div class="field"><label for="dm-email">E-mail</label>
+            <input id="dm-email" name="email" type="email" autocomplete="email" placeholder="name@company.ru"></div>
+          <div class="field span-2"><label for="dm-task">Задача</label>
+            <textarea id="dm-task" name="task" placeholder="Что нужно изготовить, материал, количество, требования по контролю"></textarea></div>
+        </div>
+        <p class="notice" style="margin-top:18px">Файл чертежа прикрепите на странице «Контакты» — там же
+          доступен локальный предпросмотр STEP/STL/SVG/DXF/PDF и печать бланка-спецификации.
+          Отправка происходит после вашего подтверждения по телефону или почте ПТО.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+          <button class="btn" type="submit">Сохранить заявку</button>
+          <a class="btn btn--ghost" href="contacts.html">Перейти к загрузке файлов</a>
+        </div>
+        <p id="drawing-status" class="mono mono--dim" style="margin-top:16px;text-transform:none;letter-spacing:.02em" hidden></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="print-sheet" aria-hidden="true"></div>
+
+<script defer src="js/app.js?v=4"></script>
+<script defer src="js/equipment.js"></script>
+<script>document.querySelectorAll('.foot-year').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
+<script src="js/photos.js" defer></script>
+</body>
+</html>
+
